@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="d" markerWidth="12" markerHeight="12" refX="6" refY="6"><path d="M1 6L6 1L11 6L6 11z" fill="white" stroke="#334155"/></marker></defs>
+<style>text{font:15px Arial;fill:#172033}.title{font:bold 24px Arial}.box{fill:#f8fafc;stroke:#334155;stroke-width:2}.head{fill:#dbeafe}.line{stroke:#334155;stroke-width:2;fill:none;marker-end:url(#a)}.diamond{stroke:#334155;stroke-width:2;fill:white}</style>
+<text x="30" y="36" class="title">HospitalManagementSystem — UML class diagram</text>
+<g><rect class="box head" x="420" y="70" width="260" height="150"/><text x="520" y="98" font-weight="bold">Person</text><text x="440" y="126"># id : int</text><text x="440" y="149">- name : String</text><text x="440" y="172">- age : int</text><text x="440" y="198">+ getters / validated setters</text></g>
+<g><rect class="box head" x="85" y="310" width="275" height="170"/><text x="190" y="338" font-weight="bold">Patient</text><text x="105" y="366">- diagnosis : String</text><text x="105" y="389">- outstandingBalance : double</text><text x="105" y="420">+ addCharge(amount) : boolean</text><text x="105" y="444">+ payBill(amount) : boolean</text></g>
+<g><rect class="box head" x="405" y="310" width="275" height="170"/><text x="510" y="338" font-weight="bold">Doctor</text><text x="425" y="366">- specialization : String</text><text x="425" y="389">- salary : double</text><text x="425" y="420">+ setSpecialization(String)</text><text x="425" y="444">+ displayInfo() / toString()</text></g>
+<g><rect class="box" x="35" y="590" width="235" height="100"/><text x="120" y="618" font-weight="bold">&lt;&lt;interface&gt;&gt; Billable</text><text x="55" y="650">+ addCharge(double) : boolean</text><text x="55" y="674">+ payBill(double) : boolean</text></g>
+<g><rect class="box head" x="760" y="300" width="280" height="145"/><text x="865" y="328" font-weight="bold">Department</text><text x="780" y="358">- name : String</text><text x="780" y="382">- doctors : Doctor[]</text><text x="780" y="414">+ displayInfo()</text></g>
+<g><rect class="box head" x="760" y="545" width="280" height="155"/><text x="865" y="573" font-weight="bold">Appointment</text><text x="780" y="603">- patient : Patient</text><text x="780" y="627">- doctor : Doctor</text><text x="780" y="651">- details : AppointmentDetails</text><text x="780" y="680">+ displayInfo()</text></g>
+<g><rect class="box" x="420" y="565" width="260" height="120"/><text x="485" y="593" font-weight="bold">AppointmentDetails</text><text x="440" y="622">- date : LocalDate</text><text x="440" y="646">- time : LocalTime</text><text x="440" y="670">- room : String</text></g>
+<path class="line" d="M470 220L320 310"/><path class="line" d="M625 220L560 310"/><text x="345" y="266">extends</text><text x="590" y="266">extends</text>
+<path d="M85 420L55 420L55 590" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/><text x="5" y="520">realizes</text>
+<path d="M360 400L760 360" fill="none" stroke="#334155" stroke-width="2" marker-start="url(#d)"/><text x="530" y="370">0..* aggregation</text>
+<path d="M360 450L760 590" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/><text x="540" y="515">association</text>
+<path d="M900 445L900 545" fill="none" stroke="#334155" stroke-width="2" marker-start="url(#d)"/><text x="915" y="505">composition 1</text>
+<path d="M760 610L680 610" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/><text x="680" y="598">owns 1</text>
+<text x="35" y="735">Protected fields use #; private fields use −; public operations use +. Person also extends java.lang.Object.</text>
+</svg>

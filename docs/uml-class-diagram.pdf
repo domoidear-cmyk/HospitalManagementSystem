@@ -1,0 +1,80 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 900 650] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2699 >>
+stream
+BT /F1 18 Tf 30 615 Td (HospitalManagementSystem - UML class diagram) Tj ET
+0.85 0.9 0.98 rg 340 460 220 130 re f 0.15 0.2 0.28 RG 1.3 w 340 460 220 130 re S
+BT /F1 13 Tf 352 568 Td (Person) Tj ET
+BT /F1 10 Tf 352 545 Td (# id : int) Tj ET
+BT /F1 10 Tf 352 528 Td (- name : String) Tj ET
+BT /F1 10 Tf 352 511 Td (- age : int) Tj ET
+BT /F1 10 Tf 352 494 Td (+ getters and validated setters) Tj ET
+0.85 0.9 0.98 rg 70 265 250 135 re f 0.15 0.2 0.28 RG 1.3 w 70 265 250 135 re S
+BT /F1 13 Tf 82 378 Td (Patient) Tj ET
+BT /F1 10 Tf 82 355 Td (- diagnosis : String) Tj ET
+BT /F1 10 Tf 82 338 Td (- outstandingBalance : double) Tj ET
+BT /F1 10 Tf 82 321 Td (+ addCharge / payBill) Tj ET
+0.85 0.9 0.98 rg 350 265 250 135 re f 0.15 0.2 0.28 RG 1.3 w 350 265 250 135 re S
+BT /F1 13 Tf 362 378 Td (Doctor) Tj ET
+BT /F1 10 Tf 362 355 Td (- specialization : String) Tj ET
+BT /F1 10 Tf 362 338 Td (- salary : double) Tj ET
+BT /F1 10 Tf 362 321 Td (+ setSpecialization / displayInfo) Tj ET
+0.85 0.9 0.98 rg 650 290 220 110 re f 0.15 0.2 0.28 RG 1.3 w 650 290 220 110 re S
+BT /F1 13 Tf 662 378 Td (Department) Tj ET
+BT /F1 10 Tf 662 355 Td (- name : String) Tj ET
+BT /F1 10 Tf 662 338 Td (- doctors : Doctor[]) Tj ET
+0.85 0.9 0.98 rg 650 75 220 145 re f 0.15 0.2 0.28 RG 1.3 w 650 75 220 145 re S
+BT /F1 13 Tf 662 198 Td (Appointment) Tj ET
+BT /F1 10 Tf 662 175 Td (- patient : Patient) Tj ET
+BT /F1 10 Tf 662 158 Td (- doctor : Doctor) Tj ET
+BT /F1 10 Tf 662 141 Td (- details : AppointmentDetails) Tj ET
+BT /F1 10 Tf 662 124 Td (+ displayInfo) Tj ET
+0.85 0.9 0.98 rg 350 85 250 110 re f 0.15 0.2 0.28 RG 1.3 w 350 85 250 110 re S
+BT /F1 13 Tf 362 173 Td (AppointmentDetails) Tj ET
+BT /F1 10 Tf 362 150 Td (- date : LocalDate) Tj ET
+BT /F1 10 Tf 362 133 Td (- time : LocalTime) Tj ET
+BT /F1 10 Tf 362 116 Td (- room : String) Tj ET
+0.85 0.9 0.98 rg 35 70 260 100 re f 0.15 0.2 0.28 RG 1.3 w 35 70 260 100 re S
+BT /F1 12 Tf 47 148 Td (<<interface>> Billable) Tj ET
+BT /F1 10 Tf 47 125 Td (+ addCharge(double) : boolean) Tj ET
+BT /F1 10 Tf 47 108 Td (+ payBill(double) : boolean) Tj ET
+0.2 0.25 0.32 RG 1.2 w 400 460 m 220 400 l S
+BT /F1 9 Tf 300 436 Td (extends) Tj ET
+0.2 0.25 0.32 RG 1.2 w 500 460 m 480 400 l S
+BT /F1 9 Tf 502 435 Td (extends) Tj ET
+0.2 0.25 0.32 RG 1.2 w 150 265 m 150 170 l S
+BT /F1 9 Tf 155 220 Td (realizes) Tj ET
+0.2 0.25 0.32 RG 1.2 w 320 330 m 650 345 l S
+BT /F1 9 Tf 460 350 Td (0..* aggregation) Tj ET
+0.2 0.25 0.32 RG 1.2 w 320 285 m 650 150 l S
+BT /F1 9 Tf 470 225 Td (association) Tj ET
+0.2 0.25 0.32 RG 1.2 w 760 290 m 760 220 l S
+BT /F1 9 Tf 770 250 Td (composition) Tj ET
+BT /F1 9 Tf 30 35 Td (# protected; - private; + public. Person indirectly extends java.lang.Object.) Tj ET
+
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+3062
+%%EOF
